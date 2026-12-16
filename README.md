@@ -1,8 +1,8 @@
-# Hi, I'm Nirmit 👋
+![Nirmit — Rutgers Computer Science | Backend Engineering, Distributed Systems, Agentic AI](./assets/profile-banner.svg)
 
 I'm a Computer Science student at Rutgers University interested in **backend engineering, distributed systems, and trustworthy AI**. I enjoy building software that combines reliable infrastructure, real-time data, and practical machine learning.
 
-[Portfolio](https://website-portfolio-nu-three.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20my%20website-F43F5E?style=for-the-badge&logo=vercel&logoColor=white)](https://website-portfolio-nu-three.vercel.app/)
 
 ## Featured Projects
 
@@ -26,6 +26,13 @@ A campus event prediction-market platform using virtual currency, with automated
 
 **Stack:** TypeScript · React · Express · PostgreSQL · Prisma · Supabase · TimescaleDB · Railway
 
+<details>
+<summary>View system architecture</summary>
+
+![Scarlet Exchange system architecture](https://raw.githubusercontent.com/Nirmit651/HackRU2026/main/docs/scarlet-exchange-architecture.png)
+
+</details>
+
 ### [LemonLens](https://github.com/Nirmit651/lemon-lens) — Morgan Stanley Code to Give
 
 An operational analytics platform built with a team for Lemontree NYC to help nonprofit partners identify food-access needs.
@@ -35,6 +42,13 @@ An operational analytics platform built with a team for Lemontree NYC to help no
 - Demonstrates an AI-powered image-processing workflow for turning pantry photos into structured inventory data.
 
 **Stack:** Next.js · React · TypeScript · Mapbox · Claude Vision
+
+<details>
+<summary>View operational architecture</summary>
+
+![LemonLens operational architecture](https://raw.githubusercontent.com/Nirmit651/lemon-lens/main/images/systemdesign.png)
+
+</details>
 
 ### [Relay](https://github.com/Nirmit651/messaging-app)
 
@@ -57,19 +71,30 @@ A local media-processing tool that reconstructs exported Snapchat memories witho
 
 ### More projects
 
-- [Sock](https://github.com/Nirmit651/sock) — cross-platform mobile status-sharing app with real-time updates, privacy controls, and push notifications.
 - [NYC Airbnb Price Classification](https://github.com/Nirmit651/NYC-Airbnb-Price-Classification) — comparative ML study of price classification across 28,022 listings.
 - [Blog API](https://github.com/Nirmit651/blog-api) — REST API and publishing platform with JWT authentication and role-based access control.
 
 ## Technology
 
-| Area | Tools |
-| --- | --- |
-| Languages | Python, TypeScript, JavaScript, Java, C, SQL |
-| Backend & data | Node.js, Express, FastAPI, PostgreSQL, Prisma, Supabase, TimescaleDB |
-| Real-time & infrastructure | Socket.IO, Docker, AWS, Railway, Vercel |
-| AI & ML | Google ADK, Gemini, scikit-learn, TensorFlow/Keras, pandas, NumPy |
-| Frontend & mobile | React, Next.js, React Native, Expo, Tailwind CSS |
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-E8C92F?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-DF6928?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square&logoColor=white)
+
+**Backend & data**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-374151?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-34445A?style=flat-square&logo=prisma&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-16794C?style=flat-square&logo=supabase&logoColor=white) ![TimescaleDB](https://img.shields.io/badge/TimescaleDB-F4B73D?style=flat-square&logoColor=black)
+
+**Real-time & infrastructure**
+
+![Socket.IO](https://img.shields.io/badge/Socket.IO-3F3F46?style=flat-square&logo=socketdotio&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-A86000?style=flat-square&logoColor=white) ![Railway](https://img.shields.io/badge/Railway-60409C?style=flat-square&logo=railway&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-30323B?style=flat-square&logo=vercel&logoColor=white)
+
+**AI & ML**
+
+![Google ADK](https://img.shields.io/badge/Google%20ADK-4285F4?style=flat-square&logo=google&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-6A5BCE?style=flat-square&logo=googlegemini&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=black) ![TensorFlow](https://img.shields.io/badge/TensorFlow-EA7400?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-400F75?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-42658E?style=flat-square&logo=numpy&logoColor=white)
+
+**Frontend & mobile**
+
+![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-30323B?style=flat-square&logo=nextdotjs&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-087EA4?style=flat-square&logo=react&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-30323B?style=flat-square&logo=expo&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0E7490?style=flat-square&logo=tailwindcss&logoColor=white)
 
 ## Currently exploring
 
