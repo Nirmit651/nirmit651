@@ -1,4 +1,4 @@
-# Hi, I'm Nirmit Bhoyar 👋
+# Hi, I'm Nirmit 👋
 
 I'm a Computer Science student at Rutgers University interested in **backend engineering, distributed systems, and trustworthy AI**. I enjoy building software that combines reliable infrastructure, real-time data, and practical machine learning.
 
