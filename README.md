@@ -1,113 +1,78 @@
 # Hi, I'm Nirmit Bhoyar 👋
 
-I'm a **Computer Science and Data Science student at Rutgers University** pursuing a career in **Software Engineering**, with interests in full-stack development, backend systems, and applied AI/ML.
+I'm a Computer Science student at Rutgers University interested in **backend engineering, distributed systems, and trustworthy AI**. I enjoy building software that combines reliable infrastructure, real-time data, and practical machine learning.
 
-I enjoy building end-to-end applications — designing APIs and databases, implementing authentication and authorization, developing responsive interfaces, and integrating data-driven functionality.
+[Portfolio](https://website-portfolio-nu-three.vercel.app/)
 
-I'm currently continuing to strengthen my software engineering and machine learning skills while preparing for **Summer 2027 Software Engineering internships**.
+## Featured Projects
 
----
+### [FaithfulMed](https://github.com/Break-Through-Tech/Google-2B-faithfulmed-a-multi-agent-system-for-faithful-patient-friendly-medical-explanations) — Break Through Tech AI Studio, in partnership with Google
 
-## 🛠 Tech Stack
+A multi-agent LLM system that translates clinical reports into patient-friendly explanations while preserving factual accuracy.
 
-### Languages
+- Developed the Verifier agent to assess factual grounding and identify unsupported claims.
+- Contributed to dataset preprocessing, agent evaluation, and overall project coordination.
+- The team's final pipeline uses five specialized agents and evaluates factual fidelity and readability against a single-agent baseline.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat\&logo=python\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat\&logo=javascript\&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat\&logo=typescript\&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat\&logo=openjdk\&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-336791?style=flat)
+**Stack:** Python · Google ADK · Gemini · Streamlit
 
-### Frontend
+### [Scarlet Exchange](https://github.com/Nirmit651/HackRU2026) — HackRU 2026
 
-React • Next.js • Vite • HTML • CSS • Tailwind CSS
+A campus event prediction-market platform using virtual currency, with automated market resolution and real-time price updates.
 
-### Backend & Databases
+- Uses an LMSR pricing engine and a transactional PostgreSQL ledger with idempotency and reconciliation checks.
+- Integrates background workers, external transit and sports data, automated settlement, and an event outbox.
+- Streams market events through Supabase Realtime and exports historical analytics to TimescaleDB.
 
-Node.js • Express • PostgreSQL • Prisma • REST APIs • JWT
+**Stack:** TypeScript · React · Express · PostgreSQL · Prisma · Supabase · TimescaleDB · Railway
 
-### AI / Data
+### [LemonLens](https://github.com/Nirmit651/lemon-lens) — Morgan Stanley Code to Give
 
-pandas • NumPy • scikit-learn • TensorFlow/Keras • OpenCV
+An operational analytics platform built with a team for Lemontree NYC to help nonprofit partners identify food-access needs.
 
-### Tools & Platforms
+- Maps over 1,400 food-resource locations with interactive geographic and dietary filters.
+- Combines operational feedback, inventory signals, and demographic data into priority rankings and reports.
+- Demonstrates an AI-powered image-processing workflow for turning pantry photos into structured inventory data.
 
-Git • Docker • AWS • Mapbox • QGIS • Vercel
+**Stack:** Next.js · React · TypeScript · Mapbox · Claude Vision
 
----
+### [Relay](https://github.com/Nirmit651/messaging-app)
 
-# 📌 Featured Projects
+A real-time messaging application that separates server-rendered initial data from live message delivery.
 
-## 🍋 LemonLens
+- Uses authenticated Socket.IO rooms, paginated history, and PostgreSQL-backed message persistence.
+- Enforces conversation membership, input validation, and authorization on the server.
+- Persists messages before broadcasting them to connected clients.
 
-Operational analytics platform developed for **Lemontree NYC during Morgan Stanley Code to Give**, helping organizations analyze food-access needs across New York City.
+**Stack:** Next.js · TypeScript · Node.js · Socket.IO · PostgreSQL · Prisma
 
-* Built an interactive Mapbox interface for exploring **1,400+ food-resource locations**
-* Combined pantry feedback, food availability, demographic data, and operational signals into interactive analytics
-* Developed filtering, priority-ranking, and reporting workflows for identifying high-need locations
-* Designed an AI-powered image-processing workflow for transforming pantry photos into structured inventory data
+### [Snapchat Memory Restore](https://github.com/Nirmit651/snapchat-memory-restorer)
 
-**Tech:** Next.js • React • TypeScript • Mapbox • AI APIs • Data Visualization
+A local media-processing tool that reconstructs exported Snapchat memories without requiring users to upload their private archives to a remote service.
 
-[Repository](https://github.com/Nirmit651/lemon-lens)
+- Pairs source photos and videos with caption overlays, composites them, and preserves available capture metadata.
+- Processes multiple ZIP archives, handles duplicates conservatively, and reports restoration failures.
 
----
+**Stack:** Python · FastAPI · FFmpeg · Pillow
 
-## 📝 Blog API
+### More projects
 
-Full-stack publishing platform built around a REST API with separate applications for readers and authors.
+- [Sock](https://github.com/Nirmit651/sock) — cross-platform mobile status-sharing app with real-time updates, privacy controls, and push notifications.
+- [NYC Airbnb Price Classification](https://github.com/Nirmit651/NYC-Airbnb-Price-Classification) — comparative ML study of price classification across 28,022 listings.
+- [Blog API](https://github.com/Nirmit651/blog-api) — REST API and publishing platform with JWT authentication and role-based access control.
 
-* Designed an **Express REST API** backed by PostgreSQL and Prisma
-* Implemented **JWT authentication and role-based authorization** for protected and author-only routes
-* Built separate React applications for the public blog and private author dashboard
-* Added post publishing, drafts, comments, moderation, and authenticated user functionality
-* Structured the project as an **npm workspace monorepo** containing the API and both frontend clients
+## Technology
 
-**Tech:** React • Node.js • Express • PostgreSQL • Prisma • JWT • REST APIs
+| Area | Tools |
+| --- | --- |
+| Languages | Python, TypeScript, JavaScript, Java, C, SQL |
+| Backend & data | Node.js, Express, FastAPI, PostgreSQL, Prisma, Supabase, TimescaleDB |
+| Real-time & infrastructure | Socket.IO, Docker, AWS, Railway, Vercel |
+| AI & ML | Google ADK, Gemini, scikit-learn, TensorFlow/Keras, pandas, NumPy |
+| Frontend & mobile | React, Next.js, React Native, Expo, Tailwind CSS |
 
-[Repository](https://github.com/Nirmit651/blog-api)
+## Currently exploring
 
----
-
-## 🏙 NYC Airbnb Price Classification
-
-Machine learning project comparing traditional ML and neural-network approaches for classifying high-priced NYC Airbnb listings.
-
-* Trained and evaluated models across **28,022 Airbnb listings**
-* Compared tuned logistic regression against a feedforward neural network
-* Used cross-validation and F1 score to evaluate performance on an imbalanced target
-* Analyzed geographic feature effects, model limitations, and fairness considerations
-
-**Tech:** Python • pandas • NumPy • scikit-learn • TensorFlow/Keras
-
-[Repository](https://github.com/Nirmit651/NYC-Airbnb-Price-Classification)
-
----
-
-## 🗂 File Uploader
-
-Google Drive-inspired file management application focused on authentication, relational data modeling, and backend architecture.
-
-* Built authenticated user accounts and protected file-management routes
-* Implemented file uploads and hierarchical folder organization
-* Designed relational models for users, files, and folders using Prisma and PostgreSQL
-* Added file and folder creation, editing, movement, and deletion functionality
-
-**Tech:** Node.js • Express • PostgreSQL • Prisma • JavaScript
-
-[Repository](https://github.com/Nirmit651/file-uploader)
-
----
-
-## 🌱 Currently
-
-* 🤖 Developing my machine learning skills through **Break Through Tech AI**
-* 💻 Building larger full-stack applications with production-style architecture
-* ☁️ Learning more about cloud infrastructure and scalable backend systems
-* 🧠 Practicing data structures and algorithms
-
----
-
-## 🌐 Portfolio
-
-[**View my portfolio →**](https://website-portfolio-nu-three.vercel.app/)
+- Designing reliable, data-intensive backend systems and real-time applications.
+- Building and evaluating multi-agent AI systems.
+- Serving as Communications Director for the Undergraduate Student Alliance of Computer Scientists (USACS) at Rutgers.
